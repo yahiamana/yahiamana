@@ -42,17 +42,7 @@ Every project I publish here is a small step up from the previous one. I write t
 | C, SQL | Basic knowledge |
 | Spring Boot, REST APIs, PostgreSQL, JUnit, Git, Docker | Learning, applied in the projects below |
 
-## Projects
 
-Three backend projects, each one adding new concepts.
-
-| Project | What it does | Stack | Status |
-|---|---|---|---|
-| [**task-manager-api**](https://github.com/yahiamana/task-manager-api) | REST API to create, update, filter and delete tasks, with input validation and tests | Java, Spring Boot, Spring Data JPA, PostgreSQL, JUnit | In progress |
-| [**library-api**](https://github.com/yahiamana/library-api) | Books, authors and borrowing, with relations, search, pagination and OpenAPI docs | Java, Spring Boot, JPA relations, PostgreSQL | Planned |
-| [**expense-tracker-api**](https://github.com/yahiamana/expense-tracker-api) | Personal expenses with user accounts and JWT login, started with one Docker Compose command | Java, Spring Boot, Spring Security, PostgreSQL, Docker | Planned |
-
-**Learning path:** CRUD and testing, then data modelling and relations, then security and deployment.
 
 ## How I work
 
